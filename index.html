@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nursel Anıl — Fonksiyonel Beslenme Uzmanı</title>
+<meta name="description" content="Bilime dayalı fonksiyonel ve bütüncül beslenme danışmanlığı. Kişiye özel, sürdürülebilir bir sağlık yaklaşımı.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a href="#home" class="skip-link">İçeriğe geç</a>
+
+<header class="site-header" id="siteHeader">
+  <a href="#home" class="logo">
+    <span class="logo-name">Nursel Anıl</span>
+    <span class="logo-caption">Fonksiyonel Beslenme Uzmanı</span>
+  </a>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#yaklasim">Yaklaşım</a></li>
+      <li><a href="#yontem">Yöntem</a></li>
+      <li><a href="#hizmetler">Hizmetler</a></li>
+      <li><a href="#hakkimda">Hakkımda</a></li>
+      <li><a href="#kontakt">İletişim</a></li>
+    </ul>
+  </nav>
+  <div class="nav-cta">
+    <a href="#kontakt" class="btn btn-ghost mobile-cta">Randevu Al</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- HERO BENTO GRID -->
+  <section class="hero">
+    <div class="container">
+      <div class="bento-row bento-row-1">
+        <div class="bento-cell bento-hero reveal reveal-1">
+          <h1 class="hero-title">Uzun, Sağlıklı ve <em>Dengede</em> Bir Yaşam</h1>
+          <p class="hero-lede">
+            Bilime dayalı fonksiyonel beslenme yaklaşımı ile enerjinizi artırın,
+            sağlıklı yaşlanın, hayatın kalitesini yükseltin.
+          </p>
+          <a href="#yaklasim" class="btn btn-primary">Kendini Keşfet</a>
+        </div>
+
+        <div class="bento-cell bento-photo-cell reveal reveal-2">
+          <img src="assets/img/hero-portrait.jpg" alt="Nursel Anıl portresi" width="458" height="368" fetchpriority="high" decoding="async">
+        </div>
+
+        <div class="bento-cell bento-topic reveal reveal-2">
+          <span class="topic-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 20c8 0 14-6 14-14 0 0-10 0-13 6-2 4-1 8-1 8Z"/><path d="M4 20c2-5 5-8 9-10"/></svg>
+          </span>
+          <h2 class="topic-title">Fonksiyonel Beslenme</h2>
+          <p class="topic-lead">Vücudunuza Özel, Bilime Dayalı Beslenme</p>
+          <p class="topic-desc">Kişisel ihtiyaçlarınıza, yaşam tarzınıza ve hedeflerinize uygun fonksiyonel beslenme planları ile sağlığınızı kökten destekliyoruz.</p>
+          <a href="#yontem" class="btn btn-ghost btn-small">Daha Fazla Bilgi</a>
+        </div>
+
+        <div class="bento-cell bento-photo-cell reveal reveal-3">
+          <img src="assets/img/topic-fonksiyonel.jpg" alt="Fonksiyonel beslenme danışmanlığı" width="465" height="368" loading="lazy" decoding="async">
+        </div>
+      </div>
+
+      <div class="bento-row bento-row-2">
+        <div class="bento-cell bento-topic reveal reveal-3">
+          <span class="topic-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 20c8 0 14-6 14-14 0 0-10 0-13 6-2 4-1 8-1 8Z"/><path d="M4 20c2-5 5-8 9-10"/></svg>
+          </span>
+          <h2 class="topic-title">Uzun Yaşam &amp; Sağlıklı Yaşlanma</h2>
+          <p class="topic-lead">Hücrelerinizden Başlayan Gençlik</p>
+          <p class="topic-desc">Hücresel sağlığınızı destekleyen modern yaklaşımlar ve sürdürülebilir alışkanlıklarla yılları değil, yaşam kalitenizi önemsiyoruz.</p>
+          <a href="#yontem" class="btn btn-ghost btn-small">Daha Fazla Bilgi</a>
+        </div>
+
+        <div class="bento-cell bento-photo-cell reveal reveal-3">
+          <img src="assets/img/topic-bilincli.jpg" alt="Bilinçli beslenme ve yaşam tarzı" width="446" height="306" loading="lazy" decoding="async">
+        </div>
+
+        <div class="bento-cell bento-topic reveal reveal-4">
+          <span class="topic-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg>
+          </span>
+          <h2 class="topic-title">Bilinçli Beslenme &amp; Yaşam Tarzı</h2>
+          <p class="topic-lead">Zihin, Beden ve Ruh Dengesi</p>
+          <p class="topic-desc">Bilinçli beslenme ve farkındalık temelli yaşam alışkanlıkları ile daha hafif, daha enerjik ve daha mutlu bir siz.</p>
+          <a href="#yontem" class="btn btn-ghost btn-small">Daha Fazla Bilgi</a>
+        </div>
+      </div>
+
+      <div class="bento-row bento-row-3">
+        <div class="bento-cell bento-topic reveal reveal-3">
+          <span class="topic-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="5" r="2.2"/><path d="M12 7.3v6.2M12 13.5 7 21M12 13.5l5 7.5M7.5 11l4.5 1 4.5-2.2"/></svg>
+          </span>
+          <h2 class="topic-title">Metabolik Sağlık</h2>
+          <p class="topic-lead">Dengede Metabolizma, Yüksek Yaşam Enerjisi</p>
+          <p class="topic-desc">Kan şekeri dengesi, bağırsak sağlığı ve vücut kompozisyonu optimizasyonu ile metabolik sağlığınızı güçlendiriyoruz.</p>
+          <a href="#hizmetler" class="btn btn-ghost btn-small">Daha Fazla Bilgi</a>
+        </div>
+
+        <div class="bento-cell bento-photo-cell reveal reveal-4">
+          <img src="assets/img/topic-wellness.jpg" alt="Wellness coaching" width="446" height="290" loading="lazy" decoding="async">
+        </div>
+
+        <div class="bento-cell bento-topic reveal reveal-4">
+          <span class="topic-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="7" r="3.4"/><path d="M4.5 20.5c0-4.1 3.4-7 7.5-7s7.5 2.9 7.5 7"/></svg>
+          </span>
+          <h2 class="topic-title">Wellness Coaching</h2>
+          <p class="topic-lead">Sizinle. Size Özel. Sürdürülebilir.</p>
+          <p class="topic-desc">Size özel 1:1 premium danışmanlık ile hedeflerinize ulaşmanız için yanınızdayız.</p>
+          <a href="#hizmetler" class="btn btn-ghost btn-small">Daha Fazla Bilgi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- YAKLAŞIM -->
+  <section class="ansatz" id="yaklasim">
+    <div class="container ansatz-grid">
+      <div class="reveal">
+        <span class="eyebrow">Yaklaşımım</span>
+        <h2 class="ansatz-heading">Bütüncül Düşünmek. Fonksiyonel Hareket Etmek.</h2>
+      </div>
+      <div class="reveal reveal-2">
+        <p class="ansatz-text">
+          Beslenme, kalori ve makrolardan çok daha fazlasıdır. Vücudunuzu birbirine bağlı
+          bir sistem olarak ele alıyorum — sindirim, hormon dengesi, stres seviyesi ve uyku
+          birbirini doğrudan etkiler. Danışmanlığım, klasik diyet yaklaşımlarının bıraktığı
+          yerden başlıyor.
+        </p>
+        <p class="ansatz-text">
+          Güncel bilimsel bulgular ışığında, günlük yaşamınıza, metabolizmanıza ve
+          hedeflerinize uygun bir konsept birlikte geliştiriyoruz — kısa vadeli değil,
+          kalıcı bir dönüşüm için.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- YÖNTEM -->
+  <section class="methode" id="yontem">
+    <div class="container">
+      <div class="method-header reveal">
+        <span class="eyebrow">Süreç</span>
+        <h2 class="ansatz-heading">Size Özel Denge Yolculuğu</h2>
+      </div>
+      <ol class="method-list">
+        <li class="method-item reveal reveal-1">
+          <span class="method-index">01</span>
+          <div>
+            <div class="method-title">Anamnez &amp; Analiz</div>
+            <p class="method-desc">Ayrıntılı ön görüşme, laboratuvar değerleri ve yaşam tarzınız, kişisel profilinizin temelini oluşturur.</p>
+          </div>
+        </li>
+        <li class="method-item reveal reveal-2">
+          <span class="method-index">02</span>
+          <div>
+            <div class="method-title">Kişiye Özel Konsept</div>
+            <p class="method-desc">Katı kurallar yerine, fonksiyonel bağlantılara dayanan, size özel bir beslenme planı.</p>
+          </div>
+        </li>
+        <li class="method-item reveal reveal-3">
+          <span class="method-index">03</span>
+          <div>
+            <div class="method-title">Eşlik &amp; İnce Ayar</div>
+            <p class="method-desc">Planınızın ilerlemenize ve gündelik hayatınıza göre uyarlandığı düzenli kontrol görüşmeleri.</p>
+          </div>
+        </li>
+        <li class="method-item reveal reveal-4">
+          <span class="method-index">04</span>
+          <div>
+            <div class="method-title">Kalıcı Denge</div>
+            <p class="method-desc">Danışmanlık sona erdikten sonra da sizinle kalan bir beslenme bilinci.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- HİZMETLER -->
+  <section class="leistungen" id="hizmetler">
+    <div class="container">
+      <div class="method-header reveal">
+        <span class="eyebrow">Hizmetler</span>
+        <h2 class="ansatz-heading">Size Uygun Danışmanlık Programı</h2>
+      </div>
+      <div class="package-grid">
+        <div class="package-card reveal reveal-1">
+          <div class="package-title">Ön Görüşme</div>
+          <p class="package-desc">Ayrıntılı anamnez, hedef belirleme ve başlangıcınız için ilk öneriler.</p>
+          <a href="#kontakt" class="btn btn-ghost">Danışmanlık Talep Et</a>
+        </div>
+        <div class="package-card package-card--featured reveal reveal-2">
+          <div class="package-title">Eşlik Programı</div>
+          <p class="package-desc">Düzenli uyarlamalarla üç aylık kişisel takip — en çok tercih edilen programımız.</p>
+          <a href="#kontakt" class="btn btn-primary">Danışmanlık Talep Et</a>
+        </div>
+        <div class="package-card reveal reveal-3">
+          <div class="package-title">Executive Program</div>
+          <p class="package-desc">Sağlığınıza maksimum öncelik için laboratuvar tanılamayı da içeren kapsamlı takip.</p>
+          <a href="#kontakt" class="btn btn-ghost">Danışmanlık Talep Et</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HAKKIMDA -->
+  <section class="ueber-mich" id="hakkimda">
+    <div class="container about-grid">
+      <div class="about-portrait reveal">
+        <img src="assets/img/hero-portrait.jpg" alt="Nursel Anıl portresi" width="458" height="368" loading="lazy" decoding="async">
+      </div>
+      <div class="reveal reveal-2">
+        <span class="eyebrow">Hakkımda</span>
+        <h2 class="ansatz-heading">Bütüncül Beslenmede Güvenilir Adresiniz</h2>
+        <p class="ansatz-text">
+          Fonksiyonel beslenme tıbbı alanında aldığım köklü eğitimle, yıllardır
+          sağlığını ciddiye alan insanlara eşlik ediyorum — trendler yerine netlik,
+          vaatler yerine bilim sunuyorum.
+        </p>
+        <div class="about-credentials">
+          <div class="credential"><strong>10+</strong>Yıl Deneyim</div>
+          <div class="credential"><strong>500+</strong>Danışan</div>
+          <div class="credential"><strong>3</strong>Lokasyon</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEĞERLENDİRMELER -->
+  <section class="referenzen" id="degerlendirmeler">
+    <div class="container">
+      <div class="quote-block reveal">
+        <span class="eyebrow">Danışan Görüşleri</span>
+        <p class="quote">"İlk defa beslenmemin gerçekten bana uygun olduğunu hissettim — bir trende değil."</p>
+        <p class="quote-attribution">— Danışan, Eşlik Programı</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section id="kontakt">
+    <div class="container">
+      <div class="kontakt reveal">
+        <span class="eyebrow" style="color: var(--sage-soft);">İletişim</span>
+        <h2>İlk Görüşmenizi Planlayın.</h2>
+        <p>Size gerçekten uygun bir beslenme düzenine giden ilk adım — bir görüşmeyle başlar.</p>
+        <a href="mailto:info@nurselanil.de" class="btn btn-primary" id="bookingCta">Randevu Al</a>
+        <p class="kontakt-note">Randevu bağlantısı buraya eklenecek (örn. Cal.com, Calendly veya WhatsApp).</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>© 2026 Nursel Anıl — Fonksiyonel Beslenme</span>
+    <ul class="footer-links">
+      <li><span>Impressum</span></li>
+      <li><span>Gizlilik Politikası</span></li>
+      <li><a href="mailto:info@nurselanil.de">E-Posta</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
